@@ -12,4 +12,4 @@
 
 ### How To Use Coursify:
 Users will be prompted with a login page and can login or create a new user. To learn how to use the app, users can follow the help dialog found in the app by clicking the sidebar -> settings button -> help window as shown below.
-![Pasted_Graphic](uploads/f034e8ca15aee1863d1752a3b4a29aa9/Pasted_Graphic.png)
+![image](https://github.com/DJHoon24/Coursify/assets/55905294/a4ea9c9d-6d4b-497c-b162-846b4884250f)
